@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output and Vite cache
+dist/
+.vite/
+*.tsbuildinfo
+
+# Local environment files; keep examples versioned
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs and test coverage
+*.log
+npm-debug.log*
+coverage/
+
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
